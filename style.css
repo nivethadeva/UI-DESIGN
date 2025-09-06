@@ -1,0 +1,124 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  
+}
+body{
+  background-color: aqua;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #d82828;
+  padding: 15px 50px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  background-color: #102c1d;
+}
+
+.navbar .logo a {
+  text-decoration: none;
+  color: hsl(0, 75%, 52%);
+  font-size: 28px;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+/* Hover color for FlowerFy text */
+.navbar .logo a:hover {
+  color: #da0ccc;
+}
+
+/* Navbar links */
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.navbar ul li a {
+  text-decoration: none;
+  color: #f6f2f2;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.navbar ul li a:hover {
+  color: #ff69b4;
+  padding: 7px;
+}
+
+/* Header */
+.header {
+  text-align: center;
+  padding: 50px 20px;
+  color: #3513bb;
+}
+
+.header .main {
+  font-size: 48px;
+  margin-bottom: 20px;
+  
+}
+
+.header .description {
+  font-size: 18px;
+  line-height: 1.6;
+  color: #555;
+}
+
+/* Main container */
+.main-container {
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+/* 3x2 Grid */
+.content {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 2 columns */
+  grid-template-rows: repeat(3, 250px);  /* 3 rows fixed height */
+  gap: 20px; /* spacing between images */
+  max-width: 800px; /* container width */
+  margin-top: 2px;
+}
+
+/* Cards / Images */
+.card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* maintain aspect ratio & fill */
+  border-radius: 10px;
+  transition: transform 0.3s, box-shadow 0.3s;
+  cursor: pointer;
+} 
+
+.card img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 20px;
+  background-color: hsl(0, 48%, 78%);
+  margin-top: 50px;
+}
+
+.footer a {
+  text-decoration: none;
+  color: #e60a8e;
+  transition: color 0.3s;
+  
+}
+
+.footer a:hover {
+  color: #10b8de;
+}
